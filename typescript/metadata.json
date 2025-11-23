@@ -1,0 +1,5 @@
+{
+  "name": "TypeScript",
+  "description": "Une application de démonstration des fondamentaux TypeScript 5 : Interfaces, Classes et Instanciation d'objets.",
+  "requestFramePermissions": []
+}
